@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Pherenice's blog"
+title                    : "Nigel's blog"
 title_separator          : "-"
-name                     : &name "Naizheng Wang"
-description              : &description "Undergraduate student in Software Engineering with a focus on Large Language Models and fine-tuning algorithms."
+name                     : &name "Naizheng(Nigel) Wang"
+description              : &description "Master's student in Biomedical Engineering at the University of Michigan, working on deep learning for medical imaging and efficient fine-tuning of large language models."
 url                      : https://Pherenice1125.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "https://github.com/Pherenice1125"
@@ -23,13 +23,13 @@ repository               : "https://github.com/Pherenice1125"
 author:
   # Biographic information
   avatar           : "avatar.png"
-  name             : "Naizheng Wang"
+  name             : "Naizheng(Nigel) Wang"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Sichuan, China"
-  employer         : "Sichuan University"
+  bio              : "M.S. student in Biomedical Engineering @ UMich. Deep learning for medical imaging & efficient LLM fine-tuning."
+  location         : "Ann Arbor, MI, USA"
+  employer         : "University of Michigan"
   uri              : # URL
-  email            : "wnzheng@stu.scu.edu.cn" 
+  email            : "wnzheng@umich.edu" 
 
   # Academic websites
   academia         : # URL
@@ -51,24 +51,24 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : # Replace this with you Bluesky username
+  x                : Nigel Wang
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
   goodreads        : # Username
   google_plus      : # Username
   keybase          : # Username
-  instagram        : # Username
+  instagram        : Nigel Wang
   lastfm           : # Username
   linkedin         : # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
   soundcloud       : # Username
-  steam            : # Username
+  steam            : WNZHENG1125
   telegram         : # URL
   tumblr           : # Username
-  twitter          : # Username for X / Twitter
+  x                : Nigel Wang
   vine             : # Username
   weibo            : # Username
   wikipedia        : # Username
@@ -131,8 +131,8 @@ yandex_site_verification :
 
 
 # Social Sharing
-twitter:
-  username               : &twitter
+x:
+  username               : Nigel Wang
 facebook:
   username               :
   app_id                 :

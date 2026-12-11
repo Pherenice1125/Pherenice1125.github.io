@@ -11,61 +11,75 @@ redirect_from:
 
 ## Education
 ---
-**Department of Software Engineering, Sichuan University** | Sichuan, China
-B.E. in Software Engineering | 2022 - 2026 (expected)
-* Advisor: [Prof. Mingjie Tang](https://merlintang.github.io)
-* Research area: Large Language Models, Fine-tuning algorithm
+**University of Michigan** | Ann Arbor, MI, USA
+M.S. Student in Biomedical Engineering | Fall 2026 - Present
+* Academic Advisor: Prof. Tara McQueen
+
+**Sichuan University (SCU)** | Sichuan, China
+B.Eng. in Software Engineering | Sep 2022 - Jun 2026
+* GPA: 3.51/4.0 (Average: 85.49/100)
+* Second-Class Scholarship (June 2023)
+* Relevant Coursework: Data Structures and Algorithms, Computer Organization and Architecture, Operating Systems, Computer Networks, Machine Learning, Deep Learning
+
+## Internship
+---
+**Center for Biomedical Imaging Research, Tsinghua University** | Beijing, China
+Research Intern, Supervisor: Prof. Hua Guo | Jul 2025 - Sep 2025
+* Reproduced and optimized an in-house model for distortion-free diffusion-weighted imaging (DWI) to T2-FLAIR image synthesis.
+* Applied deep learning methods to MRI research, connecting model implementation with biomedical imaging needs.
+* Reviewed multimodal large models in healthcare and presented their applications, limitations, and research prospects.
 
 ## Publications
 ---
-* Li D, **Wang N**, Cheng S, et al. MixLoRA: Enhancing Supervised Fine-Tuning of Language Models with Efficient Mixture of LoRAs. (Submitted to ICML 2025, currently under revision)
-* Li D, **Wang N**, Zhang Z, et al. DynMoLE: Boosting Mixture of LoRA Experts Fine-Tuning with a Hybrid Routing Mechanism[J]. arXiv preprint arXiv:2504.00661, 2025.
-* Li D, Ma Y, **Wang N**, et al. Mixlora: Enhancing large language models fine-tuning with lora-based mixture of experts[J]. arXiv preprint arXiv:2404.15159, 2024. **(Citations: 63)**
+* Li D, **Wang N**, Zhang Z, et al. [DynMoLE: Boosting Mixture of LoRA Experts Fine-Tuning with a Hybrid Routing Mechanism](https://arxiv.org/abs/2504.00661). arXiv preprint arXiv:2504.00661, 2025. (Second author)
+* Li D, Ma Y, **Wang N**, et al. [MixLoRA: Enhancing Large Language Models Fine-Tuning with LoRA-based Mixture of Experts](https://arxiv.org/abs/2404.15159). arXiv preprint arXiv:2404.15159, 2024. (Third author; **220+ citations** on Google Scholar)
 
-## Competition Experience
+## Research Experience
 ---
-**Provincial-Level Project Leader: Large Model Fine-tuning Algorithms and System Practice** | Student Innovation and Entrepreneurship Training Program | 2023.11-2024.09
+**MixLoRA Analysis: Enhancing Supervised Fine-Tuning with Efficient Mixtures of LoRAs** | Dec 2024 - Apr 2025
+*Supervisor: [Prof. Mingjie Tang](https://merlintang.github.io), IDs Lab, Sichuan University*
+* Analyzed layer-wise parameter updates to evaluate LoRA configurations; investigated a Tsallis entropy loss for stable expert routing.
+* Used singular value decomposition (SVD) to compare singular vectors before and after fine-tuning and interpret parameter updates.
+* Led manuscript preparation, translating experimental findings into technical analysis and a coherent research narrative.
 
-**College-Level Project Member: Intelligent Soft Brace Development for Scoliosis** | Student Innovation and Entrepreneurship Training Program | 2023.11-2024.09
+**DynMoLE: Mixture of LoRA Experts with Hybrid Routing** | Aug 2024 - Oct 2024
+*Supervisor: [Prof. Mingjie Tang](https://merlintang.github.io), IDs Lab, Sichuan University*
+* Integrated Phi-3 and ChatGLM into MoE-PEFT, extending model support and the experimental evaluation pipeline.
+* Developed hybrid routing strategies using Shannon and Tsallis entropy to guide expert selection and reduce routing uncertainty.
+* Wrote the Background and Experiments sections; co-designed the architecture diagram and created experimental visualizations.
 
-**University-Level Member: Youth Research** | Youth Research Project | 2023.01-2023.08
+**MixLoRA: Efficient Fine-Tuning with LoRA-based Mixtures of Experts** | Jan 2024 - May 2024
+*Supervisor: [Prof. Mingjie Tang](https://merlintang.github.io), IDs Lab, Sichuan University*
+* Led comparative evaluations and ablation studies to assess MixLoRA configurations; designed the system architecture diagram.
+* Built experiments with Linux, Git, and MoE-PEFT; produced figures with Matplotlib, draw.io, and PowerPoint.
+* Scripted fine-tuning jobs and managed concurrent experiments with tmux under limited GPU resources.
 
-## Extra Activities
+## Projects & Talks
 ---
-**Officer, Sports Department** | Student Union of CS | 2023.09 - 2024.09
-* Organizing major college-wide sports events.
-* Provided volunteer support for various sports-related events.
+**Workshop Speaker, Google Developer Group (GDG) DevFest Chengdu** | Nov 2024
+* Delivered a two-hour workshop on MoE-PEFT and efficient large language model fine-tuning to the open-source community.
+* Combined theoretical explanations with hands-on coding demonstrations to help participants apply research methods.
 
-**President, SCU Covarient** | Student Association of CS | 2024.07 - now
-* Led academic association of **600+ members**.
-* Organized tech events (e.g., GIT tutorials, DeepSeek talks).
-* Co-hosted "DevFest" with GDG (Google Developer Groups) Chengdu.
-* Served as **workshop lead presenter** (GDG I/O Extend Nov 30, 2024).
-* Spearheaded the association's participation in the **China Open Source Conference**.
-* Earned the title of "**Active Open Source Community**" in Southwest China.
-* Secured the association's inclusion in the "Chengdu Open Source Community Map".
+**Project Leader, Large Model Resource Configuration and Algorithm Development** | Nov 2023 - Sep 2024
+* Translated laboratory research into a provincial innovation project focused on large model resource configuration.
+* Developed the core code and manuscript deliverables; led technical implementation and experimental validation.
+* Coordinated progress reports and research discussions; the project was selected as a provincial entrepreneurship project.
 
-## Awards & Honors
+## Leadership
 ---
-* Second-Class Scholarship for Academic Excellence -- 2024.7
-* Outstanding Student in Arts and Sports Activities -- 2025.3
-* Excellent Student Association Cadre -- 2025.3
+**President, Covariant Innovation Computer Association, School of Computer Science, SCU** | Aug 2024 - Aug 2025
+* Led SCU's student-run computer association, supporting a community of 500+ active members.
+* Organized Git workshops, DeepSeek analysis sessions, and GDG DevFest to support open-source learning and AI research exchange.
+* Coordinated cross-departmental events to develop members' practical computing skills and technical engagement.
 
-## Skills
+## Athletic Achievements
 ---
-* *Languages*: Chinese, English(CET-6 passed; TOEFL preparation ongoing).
-* *Programming*: `Python`, `C`, `MySQL`.
+* **8th**, 200 m Individual Medley, First Student (Youth) Games of China (Group D, Collegiate Professional Division) -- Nov 2023
+* **6th**, 200 m IM; **5th**, 400 m IM, National University Swimming Championship (Southern Division) -- Oct 2023
+* **7th**, 400 m IM, National University Swimming Championship Finals (Group D, Collegiate Professional Division) -- Apr 2023
 
-## Interests & Additional Skills
+## Skills & Interests
 ---
-* *Athletic Pursuits:*
-    * **Competitive Swimmer:** Member of the University Swimming Team and a **National First-Grade Athlete**. Demonstrated exceptional discipline and perseverance through rigorous training and high-stakes competitions.
-    * Consistently achieved top placements in national swimming championships, including:
-        * **7th Place**, 400m Individual Medley (Group D, Collegiate Professional Division), 2023 National College Students Swimming Championships (Final).
-        * **8th Place**, 200m Individual Medley (Group D, Collegiate Professional Division), 2023 1st National Youth Games (Final).
-        * Achieved **6th** in 200m and **5th** in 400m Individual Medley at the 2023 National College Students Swimming Championships (Southern Region).
-    * **Diverse Sports Enthusiast:** Actively engage in cycling and badminton, developing exceptional resilience and endurance. These pursuits reinforce a tenacious work ethic and ability to overcome challenges.
-* *Interpersonal & Leadership Skills:*
-    * Possess strong social acumen, consistently building new connections and effectively integrating diverse resources.
-    * Demonstrated robust leadership capabilities through active involvement in student organizations and project management roles (as evidenced in "Competition Experience" and "Extra Activities" sections).
-    * Maintain a highly positive and proactive attitude towards life and research, complemented by strong communication and outstanding presentation abilities.
+* *Programming*: Python, PyTorch (advanced); C, NumPy, pandas (intermediate); Java, SQL; C++, TypeScript, JavaScript (intermediate)
+* *Languages*: Mandarin Chinese (native); English (advanced; TOEFL iBT 99)
+* *Interests*: Swimming (China National Level 1 Athlete), tennis, badminton, cycling, hiking
