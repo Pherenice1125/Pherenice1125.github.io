@@ -7,13 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm **Naizheng Wang**. I am a Master's student in **Biomedical Engineering** at the **University of Michigan**, advised by Prof. Tara McQueen. I received my B.Eng. in Software Engineering from **Sichuan University** in 2026.
+Hi, I'm **Naizheng Wang**. I am a Master's student in **Biomedical Engineering** at the **University of Michigan**, advised by Prof. Kevin Zhang. I received my B.Eng. in Software Engineering from **Sichuan University** in 2026.
 
-My research sits between **deep learning** and **biomedical applications**. As an undergraduate in the IDs Lab at Sichuan University, under [Prof. Mingjie Tang](https://merlintang.github.io), I worked on **parameter-efficient fine-tuning of large language models**, in particular Mixture-of-LoRA-Experts methods such as [MixLoRA](/publication/MixLoRA) and [DynMoLE](/publication/DynMoLE). In summer 2025 I was a research intern at the **Center for Biomedical Imaging Research, Tsinghua University**, with Prof. Hua Guo, where I applied deep learning to MRI: image synthesis from diffusion-weighted imaging (DWI) to T2-FLAIR. I also reviewed multimodal large models for healthcare.
+My research sits between **Artificial Intelligence** and **Biomedical Applications** such as Biomedical Imaging and Ultrasonics. As an undergraduate in the IDs Lab at Sichuan University, under [Prof. Mingjie Tang](https://merlintang.github.io), I worked on **Parameter-Efficient Fine-Tuning of large language models**, in particular Mixture-of-LoRA-Experts methods such as [MixLoRA](/publication/MixLoRA) and [DynMoLE](/publication/DynMoLE).
 
 Research Interests
 ======
-* Deep learning for medical imaging (MRI synthesis and analysis)
+* Artificial Intelligence for medical imaging
 * Multimodal large models in healthcare
 * Efficient fine-tuning of large language models (LoRA, Mixture of Experts)
 
